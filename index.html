@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn C (সি শিখুন Offline) — C Programming Learning App</title>
+  <meta name="description" content="Learn C (সি শিখুন Offline) helps beginners and students master C programming with bilingual English/Bangla notes, offline practice, and optional Google Drive backup." />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: rgba(18, 24, 38, 0.85);
+      --text: #e6edf7;
+      --muted: #9fb0c8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(129, 140, 248, 0.14), transparent 40%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 40px 20px 64px; }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; letter-spacing: 0.2px; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px 32px;
+      backdrop-filter: blur(12px);
+    }
+    h1 { margin: 0 0 12px; font-size: 2.2rem; line-height: 1.2; }
+    .lead { color: var(--muted); font-size: 1.08rem; max-width: 680px; margin: 0 0 24px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-right: 12px;
+      margin-top: 8px;
+    }
+    .btn-primary { background: var(--accent); color: #06101b; }
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--accent); }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="brand">Learn C (সি শিখুন Offline)</div>
+      <div class="nav-links">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="https://github.com/monirul-hasan06/Learn_C" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h1>Master C Programming — Bilingual &amp; Offline</h1>
+      <p class="lead">
+        Learn C (সি শিখুন Offline) is an Android educational app built by Md. Monirul Hasan
+        (<code>com.monirulhasan.learnc</code>) featuring structured C lessons in English and Bangla,
+        offline study notes, and optional Google Drive backup for your progress.
+      </p>
+      <a class="btn btn-primary" href="/privacy">Read Privacy Policy</a>
+      <a class="btn btn-secondary" href="mailto:dev.get.in.touch@gmail.com">Contact Developer</a>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Offline-First Learning</h3>
+        <p>Study core C programming concepts, syntax, and examples anytime without requiring an active internet connection.</p>
+      </div>
+      <div class="card">
+        <h3>Bilingual Notes</h3>
+        <p>Designed for learners who prefer clear explanations in both English and Bangla.</p>
+      </div>
+      <div class="card">
+        <h3>Private Drive Backup</h3>
+        <p>Optional Google Sign-In saves your progress exclusively to your private Google Drive <code>appDataFolder</code>.</p>
+      </div>
+    </div>
+
+    <footer>
+      <div>&copy; 2026 Md. Monirul Hasan &middot; Package: <code>com.monirulhasan.learnc</code></div>
+      <div>
+        <a href="/privacy">Privacy Policy</a> &middot;
+        <a href="/terms">Terms</a> &middot;
+        <a href="mailto:dev.get.in.touch@gmail.com">dev.get.in.touch@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
