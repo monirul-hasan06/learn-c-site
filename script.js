@@ -1,0 +1,138 @@
+const lessons = {
+  en: [
+    {
+      title: "Hello, C",
+      category: "Basics",
+      level: "Beginner",
+      minutes: "8 min",
+      intro: "Start with the smallest complete C program and learn how a source file becomes a running executable.",
+      code: '#include <stdio.h>\n\nint main(void) {\n    printf("Hello, C!\\n");\n    return 0;\n}'
+    },
+    {
+      title: "Variables",
+      category: "Fundamentals",
+      level: "Beginner",
+      minutes: "12 min",
+      intro: "Variables give values names and types, so the compiler knows how much memory to reserve and how to interpret it.",
+      code: 'int score = 42;\nfloat average = 87.5f;\nchar grade = \'A\';\n\nprintf("%d %f %c\\n", score, average, grade);'
+    },
+    {
+      title: "Loops",
+      category: "Control flow",
+      level: "Beginner",
+      minutes: "15 min",
+      intro: "Loops repeat a block of code until a condition changes. Use for-loops when iteration count is known.",
+      code: 'for (int i = 1; i <= 5; i++) {\n    printf("%d\\n", i);\n}'
+    },
+    {
+      title: "Functions",
+      category: "Structure",
+      level: "Intermediate",
+      minutes: "18 min",
+      intro: "Functions split a program into reusable operations with a name, inputs, and a return type.",
+      code: 'int square(int value) {\n    return value * value;\n}\n\nint result = square(6);'
+    }
+  ],
+  bn: [
+    {
+      title: "হ্যালো, C",
+      category: "ভিত্তি",
+      level: "শুরুর ধাপ",
+      minutes: "৮ মিনিট",
+      intro: "সবচেয়ে ছোট সম্পূর্ণ C প্রোগ্রামটি দিয়ে শুরু করুন এবং শিখুন কীভাবে সোর্স ফাইল রানযোগ্য প্রোগ্রামে পরিণত হয়।",
+      code: '#include <stdio.h>\n\nint main(void) {\n    printf("Hello, C!\\n");\n    return 0;\n}'
+    },
+    {
+      title: "ভ্যারিয়েবল",
+      category: "মূল ধারণা",
+      level: "শুরুর ধাপ",
+      minutes: "১২ মিনিট",
+      intro: "ভ্যালুকে নাম এবং টাইপ দিয়ে সংরক্ষণ করা যায়, যাতে কম্পাইলার জানে কতটুকু মেমরি ব্যবহার করতে হবে।",
+      code: 'int score = 42;\nfloat average = 87.5f;\nchar grade = \'A\';\n\nprintf("%d %f %c\\n", score, average, grade);'
+    },
+    {
+      title: "লুপ",
+      category: "কন্ট্রোল ফ্লো",
+      level: "শুরুর ধাপ",
+      minutes: "১৫ মিনিট",
+      intro: "শর্ত বদল না হওয়া পর্যন্ত লুপ একটি কোড ব্লক বারবার চালায়। পুনরাবৃত্তির সংখ্যা জানা থাকলে for-loop ব্যবহার করুন।",
+      code: 'for (int i = 1; i <= 5; i++) {\n    printf("%d\\n", i);\n}'
+    },
+    {
+      title: "ফাংশন",
+      category: "গঠন",
+      level: "মধ্যম",
+      minutes: "১৮ মিনিট",
+      intro: "ফাংশন প্রোগ্রামকে নাম, ইনপুট এবং রিটার্ন টাইপসহ পুনরায় ব্যবহারযোগ্য অংশে ভাগ করে।",
+      code: 'int square(int value) {\n    return value * value;\n}\n\nint result = square(6);'
+    }
+  ]
+};
+
+const preview = document.querySelector("[data-app-preview]");
+if (preview) {
+  let language = "en";
+  let activeLesson = 0;
+  const lessonButtons = [...preview.querySelectorAll(".lesson-button")];
+  const titles = [...preview.querySelectorAll("[data-lesson-title]")];
+  const intro = preview.querySelector("[data-lesson-intro]");
+  const code = preview.querySelector("[data-code]");
+  const category = preview.querySelector("[data-category]");
+  const level = preview.querySelector("[data-level]");
+  const minutes = preview.querySelector("[data-minutes]");
+  const completeButton = preview.querySelector("[data-complete]");
+
+  function renderLesson() {
+    const lesson = lessons[language][activeLesson];
+    titles.forEach((title) => { title.textContent = lesson.title; });
+    intro.textContent = lesson.intro;
+    code.textContent = lesson.code;
+    category.textContent = lesson.category;
+    level.textContent = lesson.level;
+    minutes.textContent = lesson.minutes;
+    completeButton.classList.remove("completed");
+    completeButton.textContent = language === "bn" ? "পাঠ সম্পন্ন" : "Mark complete";
+  }
+
+  lessonButtons.forEach((button, index) => {
+    button.addEventListener("click", () => {
+      activeLesson = index;
+      lessonButtons.forEach((item) => item.classList.remove("active"));
+      button.classList.add("active");
+      renderLesson();
+    });
+  });
+
+  preview.querySelectorAll("[data-language]").forEach((button) => {
+    button.addEventListener("click", () => {
+      language = button.dataset.language;
+      preview.querySelectorAll("[data-language]").forEach((item) => item.classList.toggle("active", item === button));
+      lessonButtons.forEach((item, index) => {
+        item.querySelector("span:last-child").textContent = lessons[language][index].title;
+      });
+      renderLesson();
+    });
+  });
+
+  preview.querySelector("[data-copy]").addEventListener("click", async () => {
+    const copyButton = preview.querySelector("[data-copy]");
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      copyButton.textContent = language === "bn" ? "কপি হয়েছে" : "Copied";
+    } catch {
+      copyButton.textContent = language === "bn" ? "কপি করা যায়নি" : "Copy failed";
+    }
+    setTimeout(() => {
+      copyButton.textContent = language === "bn" ? "কপি" : "Copy";
+    }, 1600);
+  });
+
+  completeButton.addEventListener("click", () => {
+    completeButton.classList.toggle("completed");
+    completeButton.textContent = completeButton.classList.contains("completed")
+      ? (language === "bn" ? "সম্পন্ন ✓" : "Completed ✓")
+      : (language === "bn" ? "পাঠ সম্পন্ন" : "Mark complete");
+  });
+
+  renderLesson();
+}
