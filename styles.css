@@ -346,6 +346,37 @@ pre { margin:0; overflow:auto; padding:18px; color:var(--code-text); font-family
 .back-link { display:inline-block;margin-bottom:18px;color:var(--accent);text-decoration:none;font-weight:800; }
 .policy-meta { border-bottom:1px solid var(--border);padding-bottom:18px; }
 
+.privacy-main { width:min(calc(100% - 32px),1120px); margin:32px auto 64px; }
+.privacy-card { max-width:none; padding:44px; }
+.privacy-header { margin-bottom:38px; }
+.privacy-header .eyebrow { display:flex; margin:18px 0 10px; }
+.privacy-header h1 { margin-bottom:10px; max-width:none; font-size:clamp(2.6rem,6vw,4.6rem); }
+.privacy-intro { max-width:620px; margin-bottom:24px; color:var(--muted); font-size:1.08rem; }
+.privacy-meta { display:flex; flex-wrap:wrap; gap:10px 26px; padding:16px 0; }
+.privacy-meta span { display:flex; flex-direction:column; color:var(--muted); font-size:.82rem; }
+.privacy-meta strong { color:var(--text); font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; }
+.privacy-layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:44px; align-items:start; }
+.privacy-toc { position:sticky; top:24px; display:grid; gap:7px; border-right:1px solid var(--border); padding-right:20px; }
+.privacy-toc strong { margin-bottom:7px; color:var(--text); font-size:.78rem; text-transform:uppercase; letter-spacing:.08em; }
+.privacy-toc a { color:var(--muted); text-decoration:none; font-size:.86rem; }
+.privacy-toc a:hover { color:var(--accent); }
+.privacy-content { min-width:0; }
+.policy-lead { margin-bottom:12px; padding:18px 20px; border:1px solid var(--border); border-radius:12px; background:rgba(184,215,123,.055); color:var(--text); }
+.policy-section { padding:28px 0; border-bottom:1px solid var(--border); scroll-margin-top:24px; }
+.policy-section:last-child { border-bottom:0; }
+.policy-section h2 { display:flex; align-items:center; gap:10px; margin:0 0 12px; color:var(--text); font-size:1.28rem; }
+.policy-section h2 span { width:34px; height:34px; display:grid; flex:0 0 auto; place-items:center; border-radius:9px; background:rgba(184,215,123,.11); color:var(--accent); font-size:.76rem; }
+.policy-section p { margin-bottom:12px; }
+.policy-section ul { margin:12px 0; padding-left:20px; }
+.policy-section li { margin-bottom:7px; }
+.policy-callout { border-left:3px solid var(--accent); border-radius:8px; padding:16px 18px; background:rgba(184,215,123,.055); }
+.policy-callout strong { color:var(--text); }
+.policy-callout p { margin:5px 0 8px; }
+.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px; }
+.contact-grid a, .contact-grid div { display:flex; flex-direction:column; min-width:0; border:1px solid var(--border); border-radius:10px; padding:14px; text-decoration:none; background:rgba(255,255,255,.025); }
+.contact-grid span { color:var(--muted); font-size:.76rem; }
+.contact-grid strong { margin-top:3px; overflow-wrap:anywhere; font-size:.88rem; }
+
 .not-found { min-height:70vh;display:grid;place-items:center;text-align:center; }
 .not-found h1 { font-size:clamp(4rem,12vw,8rem);margin:0;line-height:.9; }
 .not-found p { color:var(--muted); }
@@ -379,6 +410,17 @@ pre { margin:0; overflow:auto; padding:18px; color:var(--code-text); font-family
   .cta { margin-top:62px;padding:30px 24px; }
   .footer-inner { align-items:flex-start;flex-direction:column; }
   .policy-card { padding:24px 18px; }
+  .privacy-main { width:min(calc(100% - 28px),1120px); }
+  .privacy-header { margin-bottom:24px; }
+  .privacy-header h1 { font-size:clamp(2.35rem,12vw,3.4rem); }
+  .privacy-meta { display:grid; grid-template-columns:1fr; gap:8px; }
+  .privacy-layout { grid-template-columns:1fr; gap:16px; }
+  .privacy-toc { position:static; grid-template-columns:repeat(2,minmax(0,1fr)); border-right:0; border-bottom:1px solid var(--border); padding:0 0 18px; }
+  .privacy-toc strong { grid-column:1/-1; }
+  .privacy-toc a { padding:5px 0; }
+  .policy-section { padding:22px 0; }
+  .policy-section h2 { align-items:flex-start; }
+  .contact-grid { grid-template-columns:1fr; }
 }
 @media (max-width:420px) {
   .brand { font-size:.92rem; }
