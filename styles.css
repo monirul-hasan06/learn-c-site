@@ -95,14 +95,8 @@ img { display: block; max-width: 100%; }
 .brand-mark {
   width: 38px;
   height: 38px;
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--border);
+  flex: 0 0 auto;
   border-radius: 50%;
-  background: rgba(184, 215, 123, 0.12);
-  color: var(--accent);
-  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.08);
 }
 .nav-links { display: flex; align-items: center; gap: 24px; }
 .nav-links a {
