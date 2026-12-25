@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Learn C (সি শিখুন Offline) — C Programming Learning App</title>
-  <meta name="description" content="Learn C (সি শিখুন Offline) helps beginners and students master C programming with bilingual English/Bangla notes, offline practice, and optional Google Drive backup." />
+  <meta name="description" content="Learn C (সি শিখুন Offline) is a bilingual, offline-first Android app for learning C programming." />
   <meta name="theme-color" content="#080d18" />
   <meta property="og:title" content="Learn C (সি শিখুন Offline)" />
   <meta property="og:description" content="Learn C programming with bilingual English/Bangla lessons and offline-first study tools." />
@@ -17,15 +17,12 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav wrap" aria-label="Primary navigation">
-      <a class="brand" href="/" aria-label="Learn C home">
-        <span class="brand-mark" aria-hidden="true">C</span>
-        <span>Learn C <span lang="bn">(সি শিখুন)</span></span>
-      </a>
+      <a class="brand" href="/" aria-label="Learn C home"><span class="brand-mark" aria-hidden="true">C</span><span>Learn C <span lang="bn">(সি শিখুন)</span></span></a>
       <div class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#preview">Try preview</a>
-        <a href="/privacy">Privacy</a>
-        <a class="nav-cta" href="https://github.com/monirul-hasan06/Learn_C" target="_blank" rel="noopener">View project</a>
+        <a href="/features">Features</a>
+        <a href="/preview">Try preview</a>
+        <a href="/learning">Learning path</a>
+        <a class="nav-cta" href="/faq">FAQ</a>
       </div>
     </nav>
   </header>
@@ -37,8 +34,8 @@
         <h1>Learn C.<br><span class="gradient-text">Build with confidence.</span></h1>
         <p class="hero-copy">Master C programming with clear lessons in English and Bangla, practical examples, and an offline-first study experience.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#preview">Try the app preview <span aria-hidden="true">↓</span></a>
-          <a class="btn btn-secondary" href="https://github.com/monirul-hasan06/Learn_C" target="_blank" rel="noopener">Explore source</a>
+          <a class="btn btn-primary" href="/preview">Try the app preview</a>
+          <a class="btn btn-secondary" href="/features">Explore features</a>
         </div>
         <div class="hero-proof" aria-label="App highlights">
           <span>Offline study</span>
@@ -46,7 +43,6 @@
           <span>Private backup</span>
         </div>
       </div>
-
       <div class="phone-stage" aria-label="Learn C app interface preview">
         <div class="phone-glow"></div>
         <div class="phone" aria-hidden="true">
@@ -56,10 +52,7 @@
               <div><small>Welcome back</small><strong>Keep learning</strong></div>
               <div class="phone-avatar">M</div>
             </div>
-            <div class="progress-card">
-              <strong>Your learning progress</strong>
-              <div class="progress-track"><span></span></div>
-            </div>
+            <div class="progress-card"><strong>Your learning progress</strong><div class="progress-track"><span></span></div></div>
             <div class="topic-stack">
               <div class="topic-mini"><span class="topic-mini-icon">01</span><div><strong>Basics &amp; Setup</strong><small>Build your first program</small></div></div>
               <div class="topic-mini"><span class="topic-mini-icon">02</span><div><strong>Variables &amp; Types</strong><small>Store and use values</small></div></div>
@@ -71,121 +64,14 @@
       </div>
     </section>
 
-    <section class="section" id="features">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Built for steady progress</p>
-          <h2>Everything you need to understand C.</h2>
-          <p>Move from fundamentals to practical programming with focused lessons and examples designed for students and first-time developers.</p>
-        </div>
-        <div class="grid-3">
-          <article class="feature-card"><div class="feature-icon" aria-hidden="true">A/অ</div><h3>Bilingual explanations</h3><p>Learn concepts through clear English and Bangla explanations without losing technical context.</p></article>
-          <article class="feature-card"><div class="feature-icon" aria-hidden="true">↓</div><h3>Offline-first learning</h3><p>Study lesson notes and core examples anytime, even when an internet connection is unavailable.</p></article>
-          <article class="feature-card"><div class="feature-icon" aria-hidden="true">⌁</div><h3>Private cloud backup</h3><p>Choose Google Sign-In to back up progress to the app’s private Google Drive appDataFolder.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section preview-section" id="preview">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Interactive demo</p>
-          <h2>See a lesson in action.</h2>
-          <p>Explore a static preview of the learning experience. Content and completion here are demo-only and are not synced with the Android app.</p>
-        </div>
-        <div class="preview-shell" data-app-preview>
-          <aside class="preview-sidebar" aria-label="Demo lessons">
-            <div class="preview-sidebar-head"><strong>Lessons</strong><span class="demo-badge">Demo</span></div>
-            <div class="lesson-list">
-              <button class="lesson-button active" type="button"><span class="lesson-number">1</span><span>Hello, C</span></button>
-              <button class="lesson-button" type="button"><span class="lesson-number">2</span><span>Variables</span></button>
-              <button class="lesson-button" type="button"><span class="lesson-number">3</span><span>Loops</span></button>
-              <button class="lesson-button" type="button"><span class="lesson-number">4</span><span>Functions</span></button>
-            </div>
-          </aside>
-          <div class="preview-main">
-            <div class="preview-toolbar">
-              <h3>Learn C / <span data-lesson-title>Hello, C</span></h3>
-              <div class="preview-tools" aria-label="Preview language">
-                <button class="tool-button active" type="button" data-language="en">EN</button>
-                <button class="tool-button" type="button" data-language="bn" lang="bn">বাংলা</button>
-              </div>
-            </div>
-            <article class="lesson-content">
-              <div class="lesson-meta"><span data-category>Basics</span><span data-level>Beginner</span><span data-minutes>8 min</span></div>
-              <h3 data-lesson-title>Hello, C</h3>
-              <p data-lesson-intro>Start with the smallest complete C program and learn how a source file becomes a running executable.</p>
-              <div class="code-box">
-                <div class="code-head"><span>main.c</span><button class="copy-button" type="button" data-copy>Copy</button></div>
-                <pre><code data-code>#include &lt;stdio.h&gt;
-
-int main(void) {
-    printf("Hello, C!\n");
-    return 0;
-}</code></pre>
-              </div>
-              <div class="preview-actions"><button class="complete-button" type="button" data-complete>Mark complete</button></div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Learning path</p>
-          <h2>Start small. Build real understanding.</h2>
-        </div>
-        <div class="topic-grid">
-          <article class="topic-card"><div class="feature-icon">01</div><h3>Basics</h3><p>Setup, syntax, input, output, and your first program.</p></article>
-          <article class="topic-card"><div class="feature-icon">02</div><h3>Data</h3><p>Variables, types, operators, and expressions.</p></article>
-          <article class="topic-card"><div class="feature-icon">03</div><h3>Logic</h3><p>Conditions, loops, arrays, and control flow.</p></article>
-          <article class="topic-card"><div class="feature-icon">04</div><h3>Structure</h3><p>Functions, pointers, memory, and practical patterns.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap trust-grid">
-        <article class="trust-card">
-          <p class="eyebrow">Privacy by choice</p>
-          <h2>Local learning, optional backup.</h2>
-          <p>The app stores core learning notes, progress, and preferences on your device. Google Sign-In is optional and backup access is limited to the private Google Drive application data scope.</p>
-          <a class="btn btn-secondary" href="/privacy">Read privacy policy</a>
-        </article>
-        <div class="stat-grid" aria-label="App overview">
-          <div class="stat"><strong>2×</strong><span>English &amp; Bangla</span></div>
-          <div class="stat"><strong>Private</strong><span>Google Drive backup</span></div>
-          <div class="stat"><strong>Offline</strong><span>Core study access</span></div>
-          <div class="stat"><strong>C</strong><span>Programming focus</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Common questions</p>
-          <h2>Before you start.</h2>
-        </div>
-        <div class="faq-list">
-          <details class="faq-item"><summary>Do I need an internet connection?</summary><p>Core learning features are designed to work offline. Internet access is only needed for optional Google Sign-In and Drive backup or restoring data.</p></details>
-          <details class="faq-item"><summary>Is the app available in English and Bangla?</summary><p>The app provides bilingual learning content in English and Bangla, with an interface designed for accessible study.</p></details>
-          <details class="faq-item"><summary>Where is my backup stored?</summary><p>If enabled, app backup data is stored in your private Google Drive appDataFolder, isolated for Learn C. You can revoke access through your Google account.</p></details>
-          <details class="faq-item"><summary>Is this website an online C compiler?</summary><p>No. The website preview demonstrates lesson navigation and code examples only. It does not compile code or sync browser progress with the Android app.</p></details>
-        </div>
-      </div>
-    </section>
-
     <section class="wrap cta">
       <div class="cta-inner">
-        <p class="eyebrow">Keep progressing</p>
-        <h2>Make C feel approachable.</h2>
-        <p>Explore the project, review how data is handled, or contact the developer for support and questions.</p>
+        <p class="eyebrow">Explore the app</p>
+        <h2>Choose where to start.</h2>
+        <p>Browse features, try the lesson preview, follow the learning path, or read common questions.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/monirul-hasan06/Learn_C" target="_blank" rel="noopener">View on GitHub</a>
-          <a class="btn btn-secondary" href="mailto:dev.get.in.touch@gmail.com">Contact developer</a>
+          <a class="btn btn-primary" href="/features">View features</a>
+          <a class="btn btn-secondary" href="/learning">Open learning path</a>
         </div>
       </div>
     </section>
@@ -194,9 +80,8 @@ int main(void) {
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div>&copy; 2026 Md. Monirul Hasan &middot; <code>com.monirulhasan.learnc</code></div>
-      <div class="footer-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:dev.get.in.touch@gmail.com">Support</a></div>
+      <div class="footer-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/faq">FAQ</a><a href="mailto:dev.get.in.touch@gmail.com">Support</a></div>
     </div>
   </footer>
-  <script src="/script.js" defer></script>
 </body>
 </html>

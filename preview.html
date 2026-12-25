@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive App Preview — Learn C</title><meta name="description" content="Try a bilingual, static demo of the Learn C lesson experience." />
+  <meta name="theme-color" content="#080d18" /><link rel="canonical" href="https://learn-c-site.vercel.app/preview" /><link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">C</span><span>Learn C <span lang="bn">(সি শিখুন)</span></span></a><div class="nav-links"><a href="/features">Features</a><a href="/preview">Try preview</a><a href="/learning">Learning path</a><a class="nav-cta" href="/faq">FAQ</a></div></nav></header>
+  <main id="main" class="section preview-section">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Interactive demo</p><h2>See a lesson in action.</h2><p>Explore a static preview of the learning experience. Content and completion are demo-only and are not synced with the Android app.</p></div>
+      <div class="preview-shell" data-app-preview>
+        <aside class="preview-sidebar" aria-label="Demo lessons">
+          <div class="preview-sidebar-head"><strong>Lessons</strong><span class="demo-badge">Demo</span></div>
+          <div class="lesson-list">
+            <button class="lesson-button active" type="button"><span class="lesson-number">1</span><span>Hello, C</span></button>
+            <button class="lesson-button" type="button"><span class="lesson-number">2</span><span>Variables</span></button>
+            <button class="lesson-button" type="button"><span class="lesson-number">3</span><span>Loops</span></button>
+            <button class="lesson-button" type="button"><span class="lesson-number">4</span><span>Functions</span></button>
+          </div>
+        </aside>
+        <div class="preview-main">
+          <div class="preview-toolbar"><h3>Learn C / <span data-lesson-title>Hello, C</span></h3><div class="preview-tools" aria-label="Preview language"><button class="tool-button active" type="button" data-language="en">EN</button><button class="tool-button" type="button" data-language="bn" lang="bn">বাংলা</button></div></div>
+          <article class="lesson-content">
+            <div class="lesson-meta"><span data-category>Basics</span><span data-level>Beginner</span><span data-minutes>8 min</span></div>
+            <h3 data-lesson-title>Hello, C</h3>
+            <p data-lesson-intro>Start with the smallest complete C program and learn how a source file becomes a running executable.</p>
+            <div class="code-box"><div class="code-head"><span>main.c</span><button class="copy-button" type="button" data-copy>Copy</button></div><pre><code data-code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    printf("Hello, C!\n");
+    return 0;
+}</code></pre></div>
+            <div class="preview-actions"><button class="complete-button" type="button" data-complete>Mark complete</button></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><div>&copy; 2026 Md. Monirul Hasan &middot; <code>com.monirulhasan.learnc</code></div><div class="footer-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/faq">FAQ</a></div></div></footer>
+  <script src="/script.js" defer></script>
+</body>
+</html>

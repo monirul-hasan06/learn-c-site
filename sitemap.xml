@@ -9,4 +9,8 @@
   <url>
     <loc>https://learn-c-site.vercel.app/terms</loc>
   </url>
+  <url><loc>https://learn-c-site.vercel.app/features</loc></url>
+  <url><loc>https://learn-c-site.vercel.app/preview</loc></url>
+  <url><loc>https://learn-c-site.vercel.app/learning</loc></url>
+  <url><loc>https://learn-c-site.vercel.app/faq</loc></url>
 </urlset>
