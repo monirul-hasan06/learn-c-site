@@ -5,12 +5,12 @@ const initialTheme = savedTheme === "light" || savedTheme === "dark" ? savedThem
 
 function applyTheme(theme) {
   root.dataset.theme = theme;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#f4f7fb" : "#080d18");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#f3f0e6" : "#101310");
   const button = document.querySelector("[data-theme-toggle]");
   if (button) {
     const isLight = theme === "light";
-    button.textContent = isLight ? "☾" : "☀";
-    button.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+    button.textContent = isLight ? "Night" : "Day";
+    button.setAttribute("aria-label", isLight ? "Switch to night theme" : "Switch to day theme");
     button.setAttribute("aria-pressed", isLight ? "true" : "false");
   }
 }
