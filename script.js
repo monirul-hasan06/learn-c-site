@@ -1,3 +1,38 @@
+const root = document.documentElement;
+const savedTheme = localStorage.getItem("learn-c-theme");
+const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+const initialTheme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : systemTheme;
+
+function applyTheme(theme) {
+  root.dataset.theme = theme;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#f4f7fb" : "#080d18");
+  const button = document.querySelector("[data-theme-toggle]");
+  if (button) {
+    const isLight = theme === "light";
+    button.textContent = isLight ? "☾" : "☀";
+    button.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+    button.setAttribute("aria-pressed", isLight ? "true" : "false");
+  }
+}
+
+applyTheme(initialTheme);
+
+const navLinks = document.querySelector(".nav-links");
+if (navLinks && !navLinks.querySelector("[data-theme-toggle]")) {
+  const themeButton = document.createElement("button");
+  themeButton.type = "button";
+  themeButton.className = "theme-toggle";
+  themeButton.dataset.themeToggle = "";
+  themeButton.title = "Change color theme";
+  navLinks.insertBefore(themeButton, navLinks.firstChild);
+  applyTheme(initialTheme);
+  themeButton.addEventListener("click", () => {
+    const nextTheme = root.dataset.theme === "light" ? "dark" : "light";
+    localStorage.setItem("learn-c-theme", nextTheme);
+    applyTheme(nextTheme);
+  });
+}
+
 const lessons = {
   en: [
     {
