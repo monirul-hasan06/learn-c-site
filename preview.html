@@ -12,20 +12,20 @@
     <div class="wrap">
       <div class="section-head"><p class="eyebrow">Sample lesson</p><h2>Open a page from the app.</h2><p>This small browser preview shows the lesson format. It is separate from the Android app and does not save progress.</p></div>
       <div class="preview-shell" data-app-preview>
-        <aside class="preview-sidebar" aria-label="Demo lessons">
-          <div class="preview-sidebar-head"><strong>Lessons</strong><span class="demo-badge">Demo</span></div>
+        <aside class="preview-sidebar" aria-label="Demo lessons" data-demo-aria>
+          <div class="preview-sidebar-head"><strong data-demo-label>Lessons</strong><span class="demo-badge" data-demo-badge>Demo</span></div>
           <div class="lesson-list">
-            <button class="lesson-button active" type="button"><span class="lesson-number">1</span><span>Hello, C</span></button>
-            <button class="lesson-button" type="button"><span class="lesson-number">2</span><span>Variables</span></button>
-            <button class="lesson-button" type="button"><span class="lesson-number">3</span><span>Loops</span></button>
-            <button class="lesson-button" type="button"><span class="lesson-number">4</span><span>Functions</span></button>
+            <button class="lesson-button active" type="button" aria-pressed="true"><span class="lesson-number">1</span><span data-lesson-label>Hello, C</span></button>
+            <button class="lesson-button" type="button" aria-pressed="false"><span class="lesson-number">2</span><span data-lesson-label>Variables</span></button>
+            <button class="lesson-button" type="button" aria-pressed="false"><span class="lesson-number">3</span><span data-lesson-label>Loops</span></button>
+            <button class="lesson-button" type="button" aria-pressed="false"><span class="lesson-number">4</span><span data-lesson-label>Functions</span></button>
           </div>
         </aside>
         <div class="preview-main">
-          <div class="preview-toolbar"><h3>Learn C / <span data-lesson-title>Hello, C</span></h3><div class="preview-tools" aria-label="Preview language"><button class="tool-button active" type="button" data-language="en">EN</button><button class="tool-button" type="button" data-language="bn" lang="bn">বাংলা</button></div></div>
+          <div class="preview-toolbar"><h3><span data-breadcrumb>Learn C</span> / <span data-lesson-title aria-live="polite">Hello, C</span></h3><div class="preview-tools" aria-label="Preview language" data-language-aria><button class="tool-button active" type="button" data-language="en" aria-pressed="true">EN</button><button class="tool-button" type="button" data-language="bn" aria-pressed="false" lang="bn">বাংলা</button></div></div>
           <article class="lesson-content">
             <div class="lesson-meta"><span data-category>Basics</span><span data-level>Beginner</span><span data-minutes>8 min</span></div>
-            <h3 data-lesson-title>Hello, C</h3>
+            <h3 data-lesson-title aria-live="polite">Hello, C</h3>
             <p data-lesson-intro>Start with the smallest complete C program and learn how a source file becomes a running executable.</p>
             <div class="code-box"><div class="code-head"><span>main.c</span><button class="copy-button" type="button" data-copy>Copy</button></div><pre><code data-code>#include &lt;stdio.h&gt;
 
@@ -33,13 +33,13 @@ int main(void) {
     printf("Hello, C!\n");
     return 0;
 }</code></pre></div>
-            <div class="preview-actions"><button class="complete-button" type="button" data-complete>Mark complete</button></div>
+            <div class="preview-actions"><button class="complete-button" type="button" data-complete aria-pressed="false">Mark complete</button></div>
           </article>
         </div>
       </div>
     </div>
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><div>&copy; 2026 Md. Monirul Hasan &middot; <code>com.monirulhasan.learnc</code></div><div class="footer-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/faq">FAQ</a></div></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><div>&copy; 2026 Md. Monirul Hasan &middot; <code>com.monirulhasan.learnc</code></div><div class="footer-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/faq">FAQ</a><a href="https://github.com/monirul-hasan06/learn-c-site" target="_blank" rel="noopener">Website source</a></div></div></footer>
   <script src="/script.js" defer></script>
 </body>
 </html>
